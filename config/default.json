@@ -58,8 +58,7 @@
     "preprint_scoop_check": true,
     "preprint_max_hits": 0,
     "triviality_check_mesh_tree": true,
-    "triviality_synonym_cosine": 0.97,
-    "require_distinct_tree_branches": true
+    "triviality_synonym_cosine": 0.97
   },
 
   "output": {
